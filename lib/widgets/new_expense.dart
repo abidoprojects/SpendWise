@@ -63,14 +63,14 @@ class _NewExpenseState extends State<NewExpense> {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           const Text(
-            'Yeni Harcama Ekle',
+            'Add New Expense',
             style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
             textAlign: TextAlign.center,
           ),
           const SizedBox(height: 15),
           TextField(
             decoration: const InputDecoration(
-              labelText: 'Harcama Başlığı',
+              labelText: 'Expenditure Title',
               border: OutlineInputBorder(),
               prefixIcon: Icon(Icons.title),
             ),
@@ -79,7 +79,7 @@ class _NewExpenseState extends State<NewExpense> {
           const SizedBox(height: 15),
           TextField(
             decoration: const InputDecoration(
-              labelText: 'Miktar (₺)',
+              labelText: 'Amount (₺)',
               border: OutlineInputBorder(),
               prefixIcon: Icon(Icons.attach_money),
             ),
@@ -88,11 +88,11 @@ class _NewExpenseState extends State<NewExpense> {
           ),
           const SizedBox(height: 15),
 
-          // HATANIN DÜZELTİLDİĞİ YER: 'value' yerine 'initialValue' kullanıldı
+          
           DropdownButtonFormField<Category>(
             initialValue: _selectedCategory, 
             decoration: const InputDecoration(
-              labelText: 'Kategori Seçin',
+              labelText: 'Select Category',
               border: OutlineInputBorder(),
             ),
             items: Category.values.map((cat) {
