@@ -1,43 +1,39 @@
-# SpendWise - Smart Expense Tracker
+# SpendWise - Advanced Expense Tracker & Analytics
 
 ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Complete-success?style=for-the-badge)
 
-SpendWise is a sleek and intuitive mobile financial companion developed with **Flutter**. It empowers users to take control of their personal finances by tracking daily expenses, categorizing spending habits, and providing a real-time budget overview.
+SpendWise is a comprehensive personal finance management application built with **Flutter**. It goes beyond simple logging by providing real-time data visualization, smart search capabilities, and persistent storage, helping users understand their spending habits at a glance.
 
 ---
 
-## Key Features
+## Advanced Features
 
-* **Expense Logging:** Effortlessly record your spending with titles and amounts.
-* **Smart Categorization:** Organize expenses into 9+ specific categories including:
-    * *Housing/Rent*
-    * *Bills*
-    * *Food*
-    * *Transport*
-    * Shopping*
-    * *And more...*
-* **Advanced Date Picker:** Select custom dates for past or future entries using a built-in calendar.
-* **Live Budget Summary:** View your total spending instantly in **₺ (Turkish Lira)**.
-* **Easy Management:** Remove any entry with a single tap using a unique ID system.
-* **Material 3 Design:** A modern, clean, and icon-rich interface for a premium user experience.
+* **Data Visualization:** Real-time **Pie Charts** powered by `fl_chart` to visualize spending distribution across categories.
+* **Persistent Storage:** Integrated with `shared_preferences` to ensure your data stays on your device even after closing the app.
+* **Smart Search:** Instantly filter your transactions using the dynamic search bar.
+* **Categorization & Icons:** 9+ distinct categories (Housing, Bills, Food, Transport, etc.) with intuitive icons.
+* **Date Management:** Built-in Calendar (Date Picker) for precise financial tracking.
+* **Localization:** Fully optimized for the Turkish market with **₺ (Turkish Lira)** formatting.
+* **Device Preview:** Integrated mockup system to test UI across various screen sizes (iPhone, Android, Tablets).
 
 ---
 
 ## Technical Stack
 
-| Component | Technology |
-| :--- | :--- |
-| **Framework** | Flutter 3.x |
-| **Language** | Dart |
-| **Formatting** | `intl` Package |
-| **UI Library** | Material Design 3 |
-| **Architecture** | StatefulWidget & OOP |
+| Layer | Technology / Package | Purpose |
+| :--- | :--- | :--- |
+| **Framework** | Flutter 3.41+ | Cross-platform UI Development |
+| **Analytics** | `fl_chart` | Dynamic Pie Chart Visualization |
+| **Storage** | `shared_preferences` | Local Data Persistence (JSON-based) |
+| **Localization** | `intl` | Date & Currency Formatting |
+| **Testing** | `device_preview` | Multi-device UI Synchronization |
 
 
-## Installation
+## Installation & Setup
 
-1.  **Clone the Repo:**
+1.  **Clone the Repository:**
     ```bash
     git clone [https://github.com/your-username/SpendWise.git](https://github.com/your-username/SpendWise.git)
     ```
@@ -45,18 +41,18 @@ SpendWise is a sleek and intuitive mobile financial companion developed with **F
     ```bash
     flutter pub get
     ```
-3.  **Run the App:**
+3.  **Run the Application:**
     ```bash
     flutter run
     ```
 
 ---
 
-## Developer Note (Academic Report)
+## Engineering Highlights (Academic Note)
 
-This project showcases several core software engineering concepts:
-* **Data Persistence Logic:** Management of object lists and state updates.
-* **UI/UX Optimization:** Use of `ModalBottomSheet` and `DropdownButtonFormField`.
-* **Localization:** Adaptation of currency symbols (₺) and date formats for the Turkish market.
-* **Error Handling:** Robust validation of user inputs to prevent crashes.
+This project demonstrates the following advanced software engineering concepts:
 
+1. **State Persistence:** Implemented asynchronous data handling to serialize/deserialize JSON objects for local storage.
+2. **Dynamic UI Rendering:** Real-time list filtering using a "Search Query" logic that updates the UI instantly.
+3. **Data Mapping:** Using `enums` and `Maps` to link business logic (Categories) with UI elements (Icons/Colors).
+4. **Responsive Design:** Optimized layout for both Web and Mobile viewports using `MediaQuery` and `LayoutBuilder` principles.
